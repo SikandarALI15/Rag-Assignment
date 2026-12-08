@@ -1,0 +1,38 @@
+{
+  "answerable": [
+    {"question": "When does the Spring semester begin?", "page": 1},
+    {"question": "How many courses may I take in the summer?", "page": 1},
+    {"question": "What does it cost to register for a course after the deadline?", "page": 2},
+    {"question": "Can a strong student take more than 18 credit hours?", "page": 2},
+    {"question": "Until when can I drop a course without it showing on my transcript?", "page": 2},
+    {"question": "Can I pay my fees in parts?", "page": 3},
+    {"question": "Who gets the Merit Scholarship?", "page": 3},
+    {"question": "How much money do I get back if I quit in week three?", "page": 3},
+    {"question": "What happens if my attendance is too low?", "page": 4},
+    {"question": "I was sick on the day of the final exam. What can I do?", "page": 4},
+    {"question": "How much of the grade is the midterm worth?", "page": 4},
+    {"question": "How many books can I borrow?", "page": 5},
+    {"question": "What is the penalty for returning a book late?", "page": 5},
+    {"question": "How do I reserve a room for group study?", "page": 5},
+    {"question": "How do I get my hostel deposit back?", "page": 6},
+    {"question": "What time do I have to be back in the dormitory at night?", "page": 6},
+    {"question": "What is the price of a bus pass?", "page": 6},
+    {"question": "Where can I use a GPU for my deep learning project?", "page": 7},
+    {"question": "I forgot my Wi-Fi password and changed my phone number. Where do I go?", "page": 7},
+    {"question": "How many pages can I print for free?", "page": 7},
+    {"question": "What is the punishment for submitting work written by ChatGPT?", "page": 8},
+    {"question": "I lost my ID card. How much is a new one?", "page": 8},
+    {"question": "What do I need to complete before I can graduate?", "page": 8},
+    {"question": "Is there someone I can talk to about stress?", "page": 8}
+  ],
+  "unrelated": [
+    "Who won the 1992 cricket world cup?",
+    "How do I cook chicken biryani?",
+    "What is the capital of Australia?",
+    "Explain how black holes form.",
+    "Which phone has the best camera?",
+    "How do I fix a flat tyre?",
+    "What is the boiling point of mercury?",
+    "Who wrote Hamlet?"
+  ]
+}
